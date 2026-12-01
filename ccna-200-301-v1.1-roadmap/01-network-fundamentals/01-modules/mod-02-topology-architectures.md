@@ -8,14 +8,8 @@
 - [ ] 1.2.e Small office/home office (SOHO)
 - [ ] 1.2.f On-premises and cloud
 
-## 1. Control-Plane Logic (20m)
-- 
-
-## 2. CLI Lab & Verification Commands (40m)
+## 1. CLI Lab & Verification Commands (40m)
 ```ios
 show cdp neighbors detail
 show ip protocols
 ```
-
-## 3. Active Recall & Failure Modes (15m)
-- 

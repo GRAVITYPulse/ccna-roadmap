@@ -5,14 +5,8 @@
 - [ ] 5.4 Describe security password policy elements, such as management, complexity, and password alternatives (multifactor authentication, certificates, and biometrics)
 - [ ] 5.8 Compare authentication, authorization, and accounting concepts
 
-## 1. Control-Plane Logic (20m)
-- 
-
-## 2. CLI Lab & Verification Commands (40m)
+## 1. CLI Lab & Verification Commands (40m)
 ```ios
 show aaa servers
 show running-config | include username|enable
 ```
-
-## 3. Active Recall & Failure Modes (15m)
-- 

@@ -6,14 +6,8 @@
 - [ ] 3.3.c Host route
 - [ ] 3.3.d Floating static
 
-## 1. Control-Plane Logic (20m)
-- 
-
-## 2. CLI Lab & Verification Commands (40m)
+## 1. CLI Lab & Verification Commands (40m)
 ```ios
 show ip route static
 show ipv6 route static
 ```
-
-## 3. Active Recall & Failure Modes (15m)
-- 

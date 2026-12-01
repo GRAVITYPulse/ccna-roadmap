@@ -6,15 +6,9 @@
 - [ ] 2.5.c PortFast
 - [ ] 2.5.d Root guard, loop guard, BPDU filter, and BPDU guard
 
-## 1. Control-Plane Logic (20m)
-- 
-
-## 2. CLI Lab & Verification Commands (40m)
+## 1. CLI Lab & Verification Commands (40m)
 ```ios
 show spanning-tree
 show spanning-tree root
 show spanning-tree summary
 ```
-
-## 3. Active Recall & Failure Modes (15m)
-- 

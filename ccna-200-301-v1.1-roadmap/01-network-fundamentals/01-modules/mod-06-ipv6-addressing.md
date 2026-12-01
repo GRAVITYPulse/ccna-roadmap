@@ -7,14 +7,8 @@
 - [ ] 1.9.c Multicast
 - [ ] 1.9.d Modified EUI 64
 
-## 1. Control-Plane Logic (20m)
-- 
-
-## 2. CLI Lab & Verification Commands (40m)
+## 1. CLI Lab & Verification Commands (40m)
 ```ios
 show ipv6 interface brief
 show ipv6 route
 ```
-
-## 3. Active Recall & Failure Modes (15m)
-- 

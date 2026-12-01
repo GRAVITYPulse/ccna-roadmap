@@ -7,13 +7,7 @@
 - [ ] 6.3.a Separation of control plane and data plane
 - [ ] 6.3.b Northbound and Southbound APIs
 
-## 1. Control-Plane Logic (20m)
-- 
-
-## 2. CLI Lab & Verification Commands (40m)
+## 1. CLI Lab & Verification Commands (40m)
 ```ios
 show control-plane host open-ports
 ```
-
-## 3. Active Recall & Failure Modes (15m)
-- 
