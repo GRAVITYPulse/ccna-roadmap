@@ -11,7 +11,6 @@ Your unified quick-reference guide to subnetting, CIDR notation, group sizes, an
 2. **Subnet Octet:** Subtract the Group Size (top row) from `256`.
 3. **CIDR Notation:** Start at `/32` on the right and count down to `/25` *(right to left)*.
 
-| Row | /25 | /26 | /27 | /28 | /29 | /30 | /31 | /32 |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Group Size** | **128** | **64** | **32** | **16** | **8** | **4** | **2** | **1** |
 | **Subnet Octet** | **128** | **192** | **224** | **240** | **248** | **252** | **254** | **255** |
