@@ -11,11 +11,14 @@ Your unified quick-reference guide to subnetting, CIDR notation, group sizes, an
 2. **Subnet Octet:** Subtract the Group Size (top row) from `256`.
 3. **CIDR Notation:** Start at `/32` on the right and count down to `/25` *(right to left)*.
 
-| Row | /25 | /26 | /27 | /28 | /29 | /30 | /31 | /32 |
+| Row | Col 1 | Col 2 | Col 3 | Col 4 | Col 5 | Col 6 | Col 7 | Col 8 |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Group Size** | **128** | **64** | **32** | **16** | **8** | **4** | **2** | **1** |
-| **Subnet Octet** | **128** | **192** | **224** | **240** | **248** | **252** | **254** | **255** |
+| **Subnet** | **128** | **192** | **224** | **240** | **248** | **252** | **254** | **255** |
 | **CIDR** | **/25** | **/26** | **/27** | **/28** | **/29** | **/30** | **/31** | **/32** |
+| **3rd Octet** | **/17** | **/18** | **/19** | **/20** | **/21** | **/22** | **/23** | **/24** |
+| **2nd Octet** | **/9** | **/10** | **/11** | **/12** | **/13** | **/14** | **/15** | **/16** |
+| **1st Octet** | **/1** | **/2** | **/3** | **/4** | **/5** | **/6** | **/7** | **/8** |
 
 > **3rd Octet & Below Shortcut (The Subtract-32 / +8 Rule):**
 > The chart above maps directly to the **4th octet** (`/25` to `/32`). If your CIDR is in the **3rd octet (`/17`–`/24`)**, **2nd octet (`/9`–`/16`)**, or **1st octet (`/1`–`/8`)**:
